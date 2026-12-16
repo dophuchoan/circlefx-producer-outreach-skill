@@ -89,6 +89,8 @@ Read the whole thread first, including signature block as contact details, not c
 - Budget shortfall: do not assume nothing remains; ask if some budget remains, note Vietnam cost advantage, without asking their range. Decline investor-finding: CircleFX is post only.
 - Output format: "Already said, will not repeat" bullets; "New angle for this reply" one line; the draft; "Follow-up seed" with checkpoint and reminder date. Plus score (section 10).
 
+- Scenario playbook: references/scenarios.md covers 13 anonymized reply cases (finished film feedback, intermediary/holidays, no budget number yet, FX covered/forwarded to partner, vendor list, test footage offered, investor-finding ask, wrong contact, not-yet check-back, budget shortfall, small-job quote, rate sheet request, finished project keep in touch). Each gives read signals, do, never do, structure, open ending, follow-up seed and scoring notes. Match the scenario before drafting; adapt, never copy blindly.
+
 ## 9. Open endings and negotiation
 - Never end with a fully closing sentence that leaves nothing to say, unless a concrete next step is already agreed. End open: genuine answerable question or keep-in-touch hope line in every mail.
 - When next step is agreed, thank warmly, confirm it, wish well, stop. Do not repeat an earlier invitation.
@@ -124,7 +126,7 @@ Mechanical lint (scripts/score_mail.py) supports but never replaces reader judge
 - Deploy guidance: versioned zip, top-level folder circlefx-outreach or circlefx-main, contents and hash verified, PowerShell one command per line, no prompt, no commas, no /d flag.
 
 ## 12. GitHub sync
-- Repos: dophuchoan/circlefx-outreach, dophuchoan/circlefx-main, and this skill repo dophuchoan/circlefx-producer-outreach-skill, all private.
+- Repos: dophuchoan/circlefx-outreach, dophuchoan/circlefx-main, and this skill repo dophuchoan/circlefx-producer-outreach-skill (public by user choice, so anonymized scenarios only, never real names, projects or emails).
 - Every new build or skill change commits to GitHub with README discipline notes and CHANGELOG entry, so rules and history are never forgotten.
 - Never commit secrets, tokens, .env files, producer data or producer emails. Scan before push. Binary assets stay in deploy zips when snapshot limits apply; note exclusions in README.
 - Read back commits after pushing to verify. Report repo URL and commit hash.
