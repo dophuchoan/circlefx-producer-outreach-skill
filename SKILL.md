@@ -137,3 +137,13 @@ Mechanical lint (scripts/score_mail.py) supports but never replaces reader judge
 - Logins only through secure entry, never pasted in chat.
 - Reminders: mark important ones clearly at top, fewer unimportant messages. "Nghỉ ngơi" means stop completely with no report.
 - Messages to boss Mr Yang: short, concise English, honest warm replies, no contract or test claimed when none exists.
+
+## Delivery report rule (user order, 2026-12-16)
+After every outreach fix/build, the delivery message MUST list in full, never a vague summary:
+1. Everything changed, file by file and behaviour by behaviour, with zip name, size and SHA256.
+2. Risks and possible impact on other functions, including what could break and why it should not.
+3. Regression coverage: which test suites ran, pass/fail counts, how many identical check rounds, and known pre-existing failures named as such.
+4. What remains unverified live (real Firestore data, real sending, real inbox scan) stated plainly.
+5. Deploy scope exactly: Hosting only, or Hosting + Functions, or rules included.
+6. GitHub commit hash and repo, read back and confirmed, or the exact blocker if push failed.
+7. Manual post-deploy steps, including: after template changes, click "Xoa moi ban sua cu, dung mau goc moi" (clear old template overrides) once in the Nhom & mau email tab, otherwise Firestore overrides keep serving old templates; queued mail keeps frozen wording from queue time; hard refresh (Ctrl+F5) after deploy.
